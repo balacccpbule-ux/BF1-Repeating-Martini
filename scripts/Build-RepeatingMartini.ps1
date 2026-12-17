@@ -48,7 +48,7 @@ try {
     [Frosty.Core.Config]::Load($cfgPath)
     [Frosty.Core.App]::PluginManager = [Frosty.Core.PluginManager]::new($null, [Frosty.Core.PluginManagerType]::Editor)
 
-    $zhName = [string]::new([char[]]@(0x8FDE, 0x53D1, 0x9A6C, 0x8482, 0x5C3C))
+    $zhName = [string]::new([char[]]@(0x8FDE, 0x53D1, 0x7206, 0x70B8, 0x9A6C, 0x63D0, 0x5C3C))
 
     $proj = [Frosty.Core.FrostyProject]::new()
     $proj.ModSettings.Title = 'Repeating Explosive Martini-Henry (25-Round, 1.85s Reload)'
