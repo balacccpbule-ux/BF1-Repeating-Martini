@@ -1,0 +1,5 @@
+*.fbproject
+dist/
+Caches/
+*.log
+offline-check.json
